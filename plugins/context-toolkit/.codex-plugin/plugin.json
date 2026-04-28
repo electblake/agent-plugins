@@ -5,10 +5,10 @@
   "author": {
     "name": "Shoji",
     "email": "noreply@example.com",
-    "url": "https://github.com/"
+    "url": "https://github.com/electblake"
   },
-  "homepage": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
-  "repository": "https://github.com/microsoft/markitdown",
+  "homepage": "https://github.com/electblake/agent-plugins",
+  "repository": "https://github.com/electblake/agent-plugins",
   "license": "MIT",
   "keywords": [
     "research",
@@ -37,7 +37,7 @@
       "Tooling",
       "Write"
     ],
-    "websiteURL": "https://github.com/microsoft/markitdown",
+    "websiteURL": "https://github.com/electblake/agent-plugins",
     "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
     "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
     "defaultPrompt": [

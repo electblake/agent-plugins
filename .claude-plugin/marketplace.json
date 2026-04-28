@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "blake-technology",
+  "displayName": "Blake Technology",
+  "plugins": [
+    {
+      "name": "context-toolkit",
+      "description": "Context workflows, research mirroring, Markdown conversion, mise, browser automation, repository packing, and web search.",
+      "version": "0.1.0",
+      "source": "./plugins/context-toolkit"
+    }
+  ]
+}
