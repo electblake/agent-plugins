@@ -1,0 +1,20 @@
+{
+  "name": "blake-technology",
+  "interface": {
+    "displayName": "Blake Technology"
+  },
+  "plugins": [
+    {
+      "name": "context-toolkit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/context-toolkit"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Blake Technology"
+    }
+  ]
+}

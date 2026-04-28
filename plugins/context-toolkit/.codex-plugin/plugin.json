@@ -1,0 +1,51 @@
+{
+  "name": "context-toolkit",
+  "version": "0.1.0",
+  "description": "Research capture, markdown mirroring, pure.md snapshots, mise CLI workflows, direct MCP toolkits, and document-to-Markdown MCP tools for Codex.",
+  "author": {
+    "name": "Shoji",
+    "email": "noreply@example.com",
+    "url": "https://github.com/"
+  },
+  "homepage": "https://github.com/microsoft/markitdown/tree/main/packages/markitdown-mcp",
+  "repository": "https://github.com/microsoft/markitdown",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "markdown",
+    "pure-md",
+    "markitdown",
+    "mise",
+    "context7",
+    "playwright",
+    "web-search",
+    "repomix-mcp",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Context Toolkit",
+    "shortDescription": "Mirror docs, capture markdown, manage mise, run MCP tools, and convert files.",
+    "longDescription": "Bundles documentation research, Markdown capture and conversion, mise CLI workflows, current-doc lookup, browser automation, repository packing, environment tooling, and web search for context workflows.",
+    "developerName": "Shoji",
+    "category": "Blake Technology",
+    "capabilities": [
+      "Research",
+      "Markdown",
+      "MCP",
+      "Tooling",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/microsoft/markitdown",
+    "privacyPolicyURL": "https://privacy.microsoft.com/privacystatement",
+    "termsOfServiceURL": "https://www.microsoft.com/legal/terms-of-use",
+    "defaultPrompt": [
+      "Mirror the official docs for this dependency.",
+      "Capture this URL as markdown for project references.",
+      "Convert this PDF to Markdown with MarkItDown.",
+      "Set up mise tools, env vars, and tasks for this project."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
